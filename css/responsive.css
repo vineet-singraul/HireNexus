@@ -1,0 +1,79 @@
+/* Responsive layouts for tablet and phone screens */
+@media (max-width:700px){
+  body{font-size:15px}
+  main{width:100%;padding:14px 14px 56px}
+  .bar{min-height:70px;padding:8px 14px;border-radius:20px;margin-bottom:20px;gap:12px}
+  .brand{min-width:0;gap:8px;font-size:18px}
+  .brand img{width:46px;height:46px}
+  .brand small{font-size:8px}
+  .bar-actions{flex:0 0 auto;gap:7px}
+  .bar .icon-button{width:44px;height:44px;padding:0}
+  .hero{min-height:0;padding:30px 24px;gap:16px}
+  .hero-mascot{width:30%;max-width:220px}
+  .hero p{font-size:15.5px}
+  h2{margin-top:46px}
+  .grid,.tg{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .grid>* ,.tg>*{min-width:0}
+  .card{padding:20px}
+  .step{padding:18px 16px 18px 70px}
+  .step::after{left:14px}
+  .tree{padding:20px 16px;overflow-x:auto;font-size:12px}
+  .tl{white-space:nowrap}
+  summary{padding:16px 18px}
+  details div{padding:0 18px 16px}
+}
+
+@media (max-width:520px){
+  body{font-size:14px}
+  main{padding:10px 12px 44px}
+  .bar{min-height:62px;padding:7px 10px;border-radius:18px;gap:8px}
+  .brand{gap:6px;font-size:15px;letter-spacing:-.03em}
+  .brand img{width:38px;height:38px}
+  .brand small{font-size:7px;letter-spacing:.07em}
+  .bar-actions{gap:5px}
+  .bar .icon-button{width:40px;height:40px;padding:0}
+  .bar .icon-button svg{width:19px;height:19px}
+  .hero{display:flex;flex-direction:column;text-align:center;padding:24px 18px 22px;gap:4px;border-radius:22px}
+  .hero-mascot{width:min(190px,68vw);max-height:160px;margin:0 auto 4px}
+  .hero-copy{width:100%}
+  .eyebrow{font-size:8px;letter-spacing:.1em;margin-bottom:9px}
+  h1{font-size:clamp(30px,9vw,38px);line-height:1.06;margin-bottom:12px}
+  .hero p{font-size:13px;line-height:1.6;margin-bottom:17px}
+  .chips{justify-content:center;gap:7px}
+  .chip{padding:6px 10px;font-size:11px}
+  h2{font-size:21px;margin-top:36px}
+  .sub{font-size:12px;line-height:1.55;margin-bottom:15px}
+  .grid,.tg{grid-template-columns:minmax(0,1fr);gap:12px}
+  .card{padding:19px;border-radius:20px}
+  .card h3{font-size:16px}
+  .card p{font-size:13px;line-height:1.6}
+  .badge{font-size:9px}
+  .meta{font-size:11px}
+  .card .btn{width:100%;min-height:46px;display:flex;align-items:center;justify-content:center}
+  .note{padding:13px 14px;font-size:12px;line-height:1.6}
+  .step{padding:16px 14px 16px 62px;border-radius:18px}
+  .step::after{left:12px;width:38px;height:38px;box-shadow:0 0 0 4px rgba(139,123,255,.15)}
+  .step h3{font-size:15px;line-height:1.35}
+  .step p{font-size:12px;line-height:1.55}
+  .step small{font-size:10px}
+  .cp{padding:5px 9px;min-height:34px}
+  code{font-size:12px;padding:2px 6px;overflow-wrap:anywhere}
+  .tree{padding:18px 13px;font-size:11px}
+  .tree h3{font-size:16px}
+  .tl{padding-top:5px;padding-bottom:5px}
+  summary{padding:14px 15px;font-size:13px;line-height:1.45}
+  details div{padding:0 15px 15px;font-size:12px;line-height:1.6}
+  .tips{padding-left:18px;font-size:12px}
+  footer{margin-top:36px;font-size:11px}
+}
+
+@media (max-width:360px){
+  main{padding-right:9px;padding-left:9px}
+  .brand{font-size:14px}
+  .brand img{width:34px;height:34px}
+  .brand small{font-size:6px}
+  .bar{padding-right:8px;padding-left:8px}
+  .bar .icon-button{width:36px;height:36px}
+  .bar-actions{gap:4px}
+  .hero{padding-right:14px;padding-left:14px}
+}

@@ -1,0 +1,23 @@
+/* Components: steps, progress, folder tree, FAQ, code, tips */
+.prog{height:10px;border-radius:99px;background:var(--gl);border:1px solid var(--gb);overflow:hidden;margin:0 0 20px}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2),var(--ac3));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.step{padding:20px 20px 20px 78px;cursor:pointer;transition:opacity .3s,transform .3s}
+.step::after{counter-increment:s;content:counter(s);position:absolute;left:18px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#06122b;box-shadow:0 0 0 6px rgba(139,123,255,.18)}
+.step.done{opacity:.6}.step.done::after{content:"✓";background:linear-gradient(135deg,var(--ac2),#7dffb0)}
+.step h3{margin:0 0 4px;font-size:18px}.step p{margin:0;color:var(--mu);font-size:14.5px}
+.step small{display:block;margin-top:6px;color:var(--ac2);font-size:12.5px}
+code{background:rgba(139,123,255,.25);border:1px solid var(--gb);padding:2px 8px;border-radius:8px;font-family:Consolas,monospace;font-size:13.5px;color:var(--tx)}
+.cp{padding:4px 12px;font-size:12px;margin-left:6px;border-radius:10px}
+details{padding:0;margin-bottom:12px}
+summary{cursor:pointer;padding:18px 22px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:22px;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details div{padding:0 22px 18px;color:var(--mu);font-size:14.5px;animation:rise .4s both}
+.tips{margin:0;padding-left:20px;color:var(--mu)}.tips li{margin-bottom:8px}
+.tree{padding:22px 20px;font-family:Consolas,Menlo,monospace;font-size:14px}.tree h3{margin:0 0 12px;font-family:system-ui,sans-serif;font-size:18px}
+.tl{padding:3px 8px 3px calc(var(--n)*22px + 8px);border-left:2px solid var(--gb);margin-left:6px;opacity:0;transform:translateX(-24px);color:var(--mu)}
+.tl.f{color:var(--tx)}.tl b{color:var(--ac2)}
+.tree.in .tl{opacity:1;transform:none;transition:opacity .5s,transform .5s;transition-delay:calc(var(--i)*110ms)}
+.tl.hl{background:linear-gradient(90deg,rgba(47,213,196,.28),transparent);border-left-color:var(--ac2);border-radius:0 10px 10px 0;color:var(--tx);animation:pulse 2.4s ease-in-out infinite}
+.step .ln{position:absolute;left:39px;top:100%;width:2px;height:14px;background:linear-gradient(var(--ac),transparent)}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HireNexus AI – Extension Setup</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div id="sp"></div><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<main id="top">
+  <div class="glass bar">
+    <a class="brand" href="#top" aria-label="HireNexus AI home"><img src="assets/friendly-ai-robot.png" alt=""><span>HireNexus <strong>AI</strong><small>Smarter hiring. Brighter future.</small></span></a>
+    <div class="bar-actions">
+      <button class="icon-button" id="lang" type="button" aria-label="Switch language" title="Switch language">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path></svg>
+      </button>
+      <button class="icon-button" id="th" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"></path></svg>
+      </button>
+    </div>
+  </div>
+
+  <section class="glass hero">
+    <img class="hero-mascot" src="assets/friendly-ai-robot.png" alt="Friendly HireNexus AI robot giving a thumbs-up">
+    <div class="hero-copy"><span class="eyebrow">Aapka AI-powered job search partner</span>
+    <h1>Job dhundo. Email bhejo. Interview pao.</h1>
+    <p>Job Apply AI aapke resume ke hisaab se hiring leads dhundta hai, aur JobMail AI har company ko personal email bhejta hai. Setup sirf 5 minute ka hai.</p>
+    <div class="chips"><span class="chip">Laptop / PC</span><span class="chip">Google Chrome</span><span class="chip">Free (launch offer)</span></div>
+    </div>
+  </section>
+
+  <h2 class="rv">Ye kaise kaam karta hai</h2>
+  <p class="sub rv">Teen simple kadam, aur baaki kaam AI sambhalta hai.</p>
+  <div class="grid">
+    <article class="glass card"><h3>1. Resume upload karein</h3><p>Job Apply AI mein Google se login karke apna resume (PDF) daalein. Isi se wo samajhta hai ki aapke liye kaunsi jobs sahi hain.</p></article>
+    <article class="glass card"><h3>2. Leads paayein</h3><p>LinkedIn aur Naukri se hiring karne waalon ki email, phone aur company ki list aapko mil jaati hai.</p></article>
+    <article class="glass card"><h3>3. Email bhejein</h3><p>JobMail AI har company ke liye alag email likhta hai aur aapke apne Gmail se bhejta hai.</p></article>
+  </div>
+
+  <h2 class="rv">Step 1: Extensions download karein</h2>
+  <p class="sub rv">Pehle Job Apply AI, phir JobMail AI download karein.</p>
+  <div class="grid rv">
+    <article class="glass card"><span class="badge">Pehle ye</span><h3>Job Apply AI</h3><p>LinkedIn aur Naukri se aapke resume ke hisaab se hiring leads (email, phone, company) nikalta hai.</p><span class="meta">Job-Apply-AI.zip · 1.4 MB · v0.1.0</span><a class="btn" href="./Extension/Job-Apply-AI.zip" download="Job-Apply-AI.zip">Download Job Apply AI</a></article>
+    <article class="glass card"><span class="badge">Dusra</span><h3>JobMail AI</h3><p>Leads ki list se har company ke liye AI se personal email likhta hai aur aapke Gmail se bhejta hai.</p><span class="meta">JobMail-AI.zip · 62 KB · v1.0.0</span><a class="btn" href="./Extension/JobMail-AI.zip" download="JobMail-AI.zip">Download JobMail AI</a></article>
+    <article class="glass card"><span class="badge">Alag ZIP nahi</span><h3>LinkedIn Follow Assistant</h3><p>Is feature ke liye alag file nahi hai. Wahi Job Apply AI ka ZIP use hota hai, to dobara install karne ki zaroorat nahi.</p><span class="meta">Job-Apply-AI.zip · 1.4 MB · v0.1.0</span><a class="btn" href="./Extension/Job-Apply-AI.zip" download="Job-Apply-AI.zip">Job Apply AI ZIP download karein</a></article>
+  </div>
+  <div class="glass note rv"><b>Phone se scan kiya?</b> File phone mein download hogi, lekin extension sirf laptop/PC ke Chrome mein chalta hai. Link apne laptop par bhejein, ya ye page laptop par kholkar Download dabayein.</div>
+
+  <h2 class="rv">Step 2: Chrome mein install karein</h2>
+  <p class="sub rv">Step par click karke tick lagayein. Dono extensions ke liye ye karna hai.</p>
+  <div class="prog rv"><i id="pb"></i></div>
+  <ol class="steps rv" id="st">
+    <li class="glass step"><h3>Zip extract karein</h3><p>Downloads folder mein zip par right-click karein, phir <b>Extract All</b>, phir <b>Extract</b>. Har zip ka alag folder banega.</p></li>
+    <li class="glass step"><h3>Extensions page kholein</h3><p>Chrome ke address bar mein <code id="cu">chrome://extensions</code><button class="cp" id="cb" type="button">Copy</button> likhkar Enter dabayein.</p></li>
+    <li class="glass step"><h3>Developer mode on karein</h3><p>Page ke upar right corner mein <b>Developer mode</b> ka switch on karein.</p></li>
+    <li class="glass step"><h3>Job Apply AI load karein</h3><p>Upar left mein <b>Load unpacked</b> dabayein aur extract kiya hua <b>Job-Apply-AI</b> folder chunein.</p><small>Sahi folder wahi hai jiske andar manifest.json file dikhe.</small></li>
+    <li class="glass step"><h3>JobMail AI bhi load karein</h3><p>Pichla step dobara karein, is baar <b>JobMail-AI</b> folder chunein.</p></li>
+    <li class="glass step"><h3>Dono ko pin karein</h3><p>Chrome toolbar mein puzzle icon dabayein aur dono extensions ke saamne pin dabayein, taaki hamesha dikhein.</p></li>
+  </ol>
+
+  <h2 class="rv">Extract ke baad folder aisa dikhna chahiye</h2>
+  <p class="sub rv">Load unpacked mein wahi folder chunein jiske andar <code>manifest.json</code> dikhe (neeche highlight hai).</p>
+  <div class="tg">
+    <div class="glass tree rv"><h3>📦 Job-Apply-AI</h3>
+      <div class="tl f" style="--n:0;--i:1">📁 <b>Job-Apply-AI/</b></div>
+      <div class="tl" style="--n:1;--i:2">📁 icons/</div>
+      <div class="tl" style="--n:2;--i:3">🖼 16.png · 48.png · 128.png</div>
+      <div class="tl hl" style="--n:1;--i:4">📄 manifest.json ← yahi folder chunein</div>
+      <div class="tl" style="--n:1;--i:5">📄 background.js</div>
+      <div class="tl" style="--n:1;--i:6">📄 content.js</div>
+      <div class="tl" style="--n:1;--i:7">📄 popup.html · popup.js</div>
+      <div class="tl" style="--n:1;--i:8">📄 resume.html · resume.js</div>
+      <div class="tl" style="--n:1;--i:9">📄 offscreen.html · offscreen.js</div>
+      <div class="tl" style="--n:1;--i:10">📄 pdf.worker.min.js</div></div>
+    <div class="glass tree rv"><h3>📦 JobMail-AI</h3>
+      <div class="tl f" style="--n:0;--i:1">📁 <b>JobMail-AI/</b></div>
+      <div class="tl" style="--n:1;--i:2">📁 assets/</div>
+      <div class="tl" style="--n:2;--i:3">📄 sidepanel-….js</div>
+      <div class="tl" style="--n:2;--i:4">🎨 sidepanel-….css</div>
+      <div class="tl hl" style="--n:1;--i:5">📄 manifest.json ← yahi folder chunein</div>
+      <div class="tl" style="--n:1;--i:6">📄 background.js</div>
+      <div class="tl" style="--n:1;--i:7">📄 gmail.js</div>
+      <div class="tl" style="--n:1;--i:8">📄 sidepanel.html</div></div>
+  </div>
+  <div class="glass note rv"><b>Dhyan rakhein:</b> Kabhi Extract All se folder ke andar ek aur folder ban jaata hai. Us case mein andar wala folder chunein, jahan <code>manifest.json</code> seedha dikhe.</div>
+
+  <h2 class="rv">Step 3: Pehli baar login</h2>
+  <div class="grid rv">
+    <article class="glass card"><h3>1. Job Apply AI</h3><p>Extension kholein, <b>Sign in with Google</b> dabayein, phir apna resume (PDF) upload karein.</p></article>
+    <article class="glass card"><h3>2. JobMail AI</h3><p>Wahi email daalein jo Job Apply AI mein use kiya aur <b>Verify with Google &amp; Log in</b> dabayein. Google popup mein wahi account chunein. OTP ya email link nahi aayega.</p></article>
+  </div>
+
+  <h2 class="rv">Error aaye to</h2>
+  <p class="sub rv">Apne error par click karein.</p>
+  <div class="rv">
+    <details class="glass"><summary>LOGIN_REQUIRED: Please log in again.</summary><div>JobMail AI mein <b>Account</b> section kholkar <b>Log out</b> karein, phir wahi email dobara daalein jo Job Apply AI account mein hai.</div></details>
+    <details class="glass"><summary>NOT_REGISTERED</summary><div>Pehle Job Apply AI mein Google se sign up ya login karein, phir wahi email JobMail AI mein use karein.</div></details>
+    <details class="glass"><summary>Log out ka option nahi dikh raha, ya error baar-baar aa raha hai</summary><div><code>chrome://extensions</code> par <b>JobMail AI</b> ke saamne <b>Reload</b> dabayein aur side panel dobara kholein. Browsing data delete na karein; sirf Account ke Log out ka istemaal karein.</div></details>
+  </div>
+
+  <h2 class="rv">Zaroori baatein</h2>
+  <div class="glass card rv"><ul class="tips">
+    <li>Extract kiya hua folder <b>delete ya move na karein</b>, warna extension band ho jaayega.</li>
+    <li>Chrome “Disable developer mode extensions” ki warning dikhaye to use ignore karein. Ye normal hai.</li>
+    <li>Naya version aaye to purana folder naye se replace karein, phir extension ka <b>Reload</b> dabayein.</li>
+    <li>Roz zyada emails chahiye to JobMail ke Account section mein apni free Gemini API key daalein (aistudio.google.com/apikey).</li>
+  </ul></div>
+
+  <h2 class="rv">Aksar pooche jaane waale sawal</h2>
+  <div class="rv">
+    <details class="glass"><summary>Kya ye free hai?</summary><div>Haan, abhi launch offer ke tahat free hai.</div></details>
+    <details class="glass"><summary>Kya ye phone par chalega?</summary><div>Nahi. Extensions sirf laptop ya PC ke Google Chrome mein chalte hain. Phone par file download ho jaayegi, par install nahi hogi.</div></details>
+    <details class="glass"><summary>Email kahan se jaati hai?</summary><div>JobMail AI aapke apne Gmail se email bhejta hai. Login ke time Google popup mein aap khud account chunte hain.</div></details>
+    <details class="glass"><summary>Extension achanak band ho gaya, kyun?</summary><div>Shayad extract kiya hua folder delete ya move ho gaya. Folder wapas usi jagah rakhein, phir <code>chrome://extensions</code> par <b>Reload</b> dabayein.</div></details>
+    <details class="glass"><summary>Naya version aaye to kya karein?</summary><div>Purana folder naye folder se replace karein, phir <code>chrome://extensions</code> par extension ka <b>Reload</b> button dabayein.</div></details>
+  </div>
+
+  <footer>Koi dikkat aaye to us insaan se poochein jisne ye page bheja.</footer>
+</main>
+<script src="js/theme.js" defer></script>
+<script src="js/language.js" defer></script>
+<script src="js/steps.js" defer></script>
+<script src="js/scroll.js" defer></script>
+</body>
+</html>
