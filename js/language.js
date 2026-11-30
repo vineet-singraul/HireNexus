@@ -14,8 +14,8 @@
     ]],
     ["main > .sub", [
       "Three simple steps—then let AI handle the busywork.",
-      "Download Job Apply AI first, then JobMail AI.",
-      "Click a step to check it off. Repeat these steps for both extensions.",
+      "Download the ZIP for each of the three extensions separately.",
+      "Click a step to check it off. Repeat these steps for all three extensions.",
       "In Load unpacked, choose the folder that directly contains <code>manifest.json</code> (highlighted below).",
       "Click your error to see how to fix it."
     ]],
@@ -30,20 +30,20 @@
       "JobMail AI writes a personal email for each company and sends it from your own Gmail.",
       "Finds hiring leads (email, phone, and company) on LinkedIn and Naukri based on your resume.",
       "Creates a personal email for each company from your lead list and sends it using your Gmail.",
-      "No separate download is needed. This feature is included in the Job Apply AI ZIP.",
+      "Helps find LinkedIn company pages and open the My Network Grow page.",
       "Open the extension, select <b>Sign in with Google</b>, then upload your resume (PDF).",
       "Enter the same email you use for Job Apply AI and select <b>Verify with Google &amp; Log in</b>. Choose the same account in the Google popup. No OTP or email link is required."
     ]],
-    [".grid .card .badge", ["Download this first", "Download this second", "Included in the first ZIP"]],
-    [".grid .card .meta", ["Job-Apply-AI.zip · 1.4 MB · v0.1.0", "JobMail-AI.zip · 62 KB · v1.0.0", "Job-Apply-AI.zip · 1.4 MB · v0.1.0"]],
-    [".grid .card .btn", ["Download Job Apply AI", "Download JobMail AI", "Download the Job Apply AI ZIP"]],
+    [".grid .card .badge", ["Download this first", "Download this second", "Download this third"]],
+    [".grid .card .meta", ["Job-Apply-AI.zip · 1.4 MB · v0.1.0", "JobMail-AI.zip · 62 KB · v1.0.0", "LinkedIn-Follow-Assistant.zip · 12 KB · v1.0.0"]],
+    [".grid .card .btn", ["Download Job Apply AI", "Download JobMail AI", "Download LinkedIn Follow Assistant"]],
     [".note", [
       "<b>Opened this page on your phone?</b> The file will download to your phone, but the extension only works in Chrome on a laptop or PC. Send the link to your computer, or open this page there to download.",
       "<b>Tip:</b> Extract All may create a folder inside another folder. If so, choose the inner folder where <code>manifest.json</code> is directly visible."
     ]],
     [".step h3", [
       "Extract the ZIP file", "Open the Chrome extensions page", "Turn on Developer mode",
-      "Load Job Apply AI", "Load JobMail AI too", "Pin both extensions"
+      "Load Job Apply AI", "Load JobMail AI too", "Load LinkedIn Follow Assistant too", "Pin all three extensions"
     ]],
     [".step p", [
       "In Downloads, right-click the ZIP, select <b>Extract All</b>, then <b>Extract</b>. Each ZIP will create its own folder.",
@@ -51,11 +51,12 @@
       "Turn on the <b>Developer mode</b> switch in the top-right corner.",
       "Select <b>Load unpacked</b> at the top-left and choose the extracted <b>Job-Apply-AI</b> folder.",
       "Repeat the previous step, this time choosing the <b>JobMail-AI</b> folder.",
-      "Select the puzzle icon in Chrome's toolbar, then pin both extensions so they stay visible."
+      "Select <b>Load unpacked</b> again and choose the extracted <b>LinkedIn-Follow-Assistant</b> folder.",
+      "Select the puzzle icon in Chrome's toolbar, then pin the extensions you want to keep visible."
     ]],
     [".step small", ["Choose the folder where you can see manifest.json directly."]],
-    [".tree h3", ["📦 Job-Apply-AI", "📦 JobMail-AI"]],
-    [".tl.hl", ["📄 manifest.json ← choose this folder", "📄 manifest.json ← choose this folder"]],
+    [".tree h3", ["📦 Job-Apply-AI", "📦 JobMail-AI", "📦 LinkedIn-Follow-Assistant"]],
+    [".tl.hl", ["📄 manifest.json ← choose this folder", "📄 manifest.json ← choose this folder", "📄 manifest.json ← choose this folder"]],
     ["details summary", [
       "LOGIN_REQUIRED: Please log in again.", "NOT_REGISTERED",
       "I can't find Log out, or the error keeps coming back",
