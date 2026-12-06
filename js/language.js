@@ -35,7 +35,7 @@
       "Stay logged in to Job Apply AI. Then open JobMail and select <b>Continue with Google</b>, choosing the same account you use in Job Apply AI. If Google does not work, use the <b>email code</b> option: enter the same email and the 6-digit code we email you."
     ]],
     [".grid .card .badge", ["Download this first", "Download this second", "Download this third"]],
-    [".grid .card .meta", ["Job-Apply-AI.zip · 1.4 MB · v0.2.0", "JobMail-AI.zip · 64 KB · v1.1.0", "LinkedIn-Follow-Assistant.zip · 12 KB · v1.0.0"]],
+    [".grid .card .meta", ["Job-Apply-AI.zip · 1.4 MB · v0.3.0", "JobMail-AI.zip · 64 KB · v1.2.0", "LinkedIn-Follow-Assistant.zip · 11 KB · v1.0.0"]],
     [".grid .card .btn", ["Download Job Apply AI", "Download JobMail AI", "Download LinkedIn Follow Assistant"]],
     [".note", [
       "<b>Opened this page on your phone?</b> The file will download to your phone, but the extension only works in Chrome on a laptop or PC. Send the link to your computer, or open this page there to download.",
