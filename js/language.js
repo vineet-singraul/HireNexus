@@ -28,14 +28,14 @@
       "Sign in to Job Apply AI with Google and upload your resume (PDF). It uses your experience to find jobs that fit you.",
       "Get a list of hiring contacts from LinkedIn and Naukri, including their email, phone number, and company.",
       "JobMail AI writes a personal email for each company and sends it from your own Gmail.",
-      "Finds hiring leads (email, phone, and company) on LinkedIn and Naukri based on your resume.",
-      "Creates a personal email for each company from your lead list and sends it using your Gmail. New: the <b>Auto Apply</b> tab fills LinkedIn Easy Apply and job forms for you.",
+      "Finds hiring leads (email, phone, and company) on LinkedIn and Naukri based on your resume. New: the <b>Auto Apply</b> tab fills LinkedIn Easy Apply and job forms for you.",
+      "Creates a personal email for each company from your lead list and sends it using your Gmail.",
       "Helps find LinkedIn company pages and open the My Network Grow page.",
       "Open the extension, select <b>Sign in with Google</b>, then upload your resume (PDF).",
       "Stay logged in to Job Apply AI. Then open JobMail and select <b>Continue with Google</b>, choosing the same account you use in Job Apply AI. If Google does not work, use the <b>email code</b> option: enter the same email and the 6-digit code we email you."
     ]],
     [".grid .card .badge", ["Download this first", "Download this second", "Download this third"]],
-    [".grid .card .meta", ["Job-Apply-AI.zip · 1.4 MB · v0.3.3", "JobMail-AI.zip · 84 KB · v1.3.0", "LinkedIn-Follow-Assistant.zip · 14 KB · v1.2.0"]],
+    [".grid .card .meta", ["Job-Apply-AI.zip · 1.4 MB · v0.4.0", "JobMail-AI.zip · 69 KB · v1.2.0", "LinkedIn-Follow-Assistant.zip · 14 KB · v1.2.0"]],
     [".grid .card .btn", ["Download Job Apply AI", "Download JobMail AI", "Download LinkedIn Follow Assistant"]],
     [".note", [
       "<b>Opened this page on your phone?</b> The file will download to your phone, but the extension only works in Chrome on a laptop or PC. Send the link to your computer, or open this page there to download.",
